@@ -1,4 +1,4 @@
-<center><a href="https://mista.tech"><img src="hiimmistt.svg" width="50%"></a></center>
+<center><a href="https://mista.tech"><img src="hiimmist.svg" width="50%"></a></center>
 
 Also Mistromy or sudomist, depending on which usernames were taken.
 
