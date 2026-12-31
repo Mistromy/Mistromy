@@ -1,4 +1,4 @@
-<center><a href="https://mist0x3d.me"><img src="hiimmist.svg" width="50%"></a></center>
+<center><a href="https://mist0x3d.me"><img src="hiimmist.svg" alt="Hi, I'm Mist" width="50%"></a></center>
 
 Also Mistromy or sudomist, depending on which usernames were taken.
 
